@@ -1,0 +1,62 @@
+# ================================
+# STEP 1: Go to project directory
+# ================================
+cd D:\Desktop\Codenera_GenAI\Emotion_Detection_Project
+
+
+# ================================
+# STEP 2: Create virtual environment
+# ================================
+python -m venv venv
+
+
+# ================================
+# STEP 3: Activate virtual environment
+# ================================
+venv\Scripts\activate
+
+
+# ================================
+# STEP 4: Upgrade pip
+# ================================
+python -m pip install --upgrade pip
+
+
+# ================================
+# STEP 5: Install dependencies
+# ================================
+pip install -r requirements.txt
+
+
+# ================================
+# STEP 6: (Optional) Clean & balance dataset
+# ================================
+python clean_and_balance_dataset.py
+
+
+# ================================
+# STEP 7: Train LSTM multi-label model
+# ================================
+python src/train_multilabel.py
+OR
+python -m src.train_multilabel
+
+
+# ================================
+# STEP 8: Evaluate model performance
+# ================================
+python src/evaluate.py
+OR 
+python -m src.evaluate
+
+
+# ================================
+# STEP 9: Run Streamlit web app
+# ================================
+streamlit run app.py
+
+
+# ================================
+# STEP 10: Open browser manually
+# ================================
+# http://localhost:8501
